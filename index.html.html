@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Paradise Elite Hotel, Chidambaram</title>
+<meta name="claude:search" content="Website for Paradise Elite, a hotel in Chidambaram, Tamil Nadu. Visitors browse rooms, read the restaurant menu with veg and non-veg filters, see facilities and send a booking request. Deep green and marigold design, similar to a boutique hotel site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Hind:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#eef1ec;--surface:#ffffff;--ink:#16302d;--muted:#52665f;--green:#0f3d3a;--gold:#c58a1b;--line:#d3dbd3;--on-green:#f3efe2;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1a19;--surface:#14282680;--ink:#e8eee9;--muted:#a3b5ad;--green:#0a2b29;--gold:#e0a63a;--line:#27413d;--on-green:#f3efe2}}
+:root[data-theme="dark"]{--bg:#0d1a19;--surface:#14282680;--ink:#e8eee9;--muted:#a3b5ad;--green:#0a2b29;--gold:#e0a63a;--line:#27413d;--on-green:#f3efe2}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Hind,system-ui,sans-serif}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.15;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 20px;background:var(--green);color:var(--on-green);flex-wrap:wrap}
+nav b{font:400 22px Marcellus,serif;letter-spacing:.04em}
+nav div{display:flex;gap:16px;font-size:15px;flex-wrap:wrap}
+nav a{text-decoration:none;opacity:.9}
+.hero{background:var(--green);color:var(--on-green);padding:56px 20px 72px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-90px;bottom:-110px;width:360px;height:360px;border-radius:50%;border:2px solid var(--gold);box-shadow:0 0 0 24px #c58a1b22,0 0 0 48px #c58a1b14;opacity:.7}
+.wrap{max-width:1000px;margin:0 auto;position:relative;z-index:1}
+.hero h1{font-size:clamp(40px,9vw,76px);max-width:11ch}
+.hero p{max-width:34ch;font-size:19px;margin:18px 0 28px;opacity:.92}
+.btn{display:inline-block;background:var(--gold);color:#1b1608;font:600 16px Hind,sans-serif;padding:13px 26px;border:0;border-radius:4px;cursor:pointer;text-decoration:none}
+section{padding:56px 20px}
+section h2{font-size:clamp(28px,5vw,40px);margin-bottom:8px}
+.sub{color:var(--muted);margin:0 0 28px;max-width:50ch}
+.rooms{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.room{background:var(--surface);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.room .pic{height:130px;background:linear-gradient(135deg,var(--green),#1d6b63);display:flex;align-items:flex-end;padding:14px;color:var(--on-green);font:400 20px Marcellus,serif}
+.room:nth-child(2) .pic{background:linear-gradient(135deg,#1d4f4a,var(--gold))}
+.room:nth-child(3) .pic{background:linear-gradient(135deg,#0a2b29,#3b7d73)}
+.room div.b{padding:16px}
+.room ul{margin:8px 0 12px;padding-left:18px;color:var(--muted);font-size:15px}
+.price{font:400 22px Marcellus,serif;color:var(--gold)}
+.tabs{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap}
+.tabs button{font:500 15px Hind,sans-serif;padding:9px 18px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:30px;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--green);color:var(--on-green);border-color:var(--green)}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 36px}
+.item{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px dashed var(--line)}
+.item small{display:block;color:var(--muted);font-size:14px}
+.dot{display:inline-block;width:11px;height:11px;border:1.5px solid;border-radius:2px;margin-right:8px;position:relative;top:1px}
+.dot::after{content:"";position:absolute;inset:2px;border-radius:50%;background:currentColor}
+.veg{color:#1e8a3c}.nv{color:#b3382c}
+.amt{font-weight:600;white-space:nowrap}
+.note{font-size:14px;color:var(--muted);margin-top:16px}
+.fac{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.fac div{border-left:3px solid var(--gold);padding:4px 0 4px 14px}
+.fac b{display:block;font:400 19px Marcellus,serif}
+.fac span{color:var(--muted);font-size:15px}
+.dark{background:var(--green);color:var(--on-green)}
+.dark .sub{color:#c9d3cc}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;max-width:760px}
+label{display:grid;gap:5px;font-size:14px}
+input,select{font:inherit;padding:11px;border-radius:4px;border:1px solid var(--line);background:#fff;color:#16302d;width:100%}
+form .btn{grid-column:1/-1;justify-self:start}
+#ok{margin-top:18px;padding:14px 16px;border:1px solid var(--gold);border-radius:4px;max-width:760px}
+footer{padding:28px 20px;background:#081f1d;color:#b9c8c0;font-size:15px;text-align:center}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<nav><b>Paradise Elite</b><div><a href="#rooms">Rooms</a><a href="#menu">Restaurant</a><a href="#stay">Facilities</a><a href="#book">Book</a></div></nav>
+
+<header class="hero"><div class="wrap">
+<h1>Rest well in Chidambaram</h1>
+<p>Clean rooms, warm service and a kitchen that serves South Indian favourites all day.</p>
+<a class="btn" href="#book">Request a booking</a>
+</div></header>
+
+<section id="rooms"><div class="wrap">
+<h2>Rooms</h2>
+<p class="sub">Three room types for solo travellers, couples and families.</p>
+<div class="rooms" id="roomList"></div>
+</div></section>
+
+<section id="menu" style="padding-top:0"><div class="wrap">
+<h2>Restaurant menu</h2>
+<p class="sub">Served in our in-house restaurant and to your room.</p>
+<div class="tabs" role="group" aria-label="Filter menu">
+<button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="veg">Veg</button><button aria-pressed="false" data-f="nv">Non-veg</button>
+</div>
+<div class="menu" id="menuList"></div>
+<p class="note">Sample menu. Prices are placeholders until the real menu is added. Taxes extra.</p>
+</div></section>
+
+<section id="stay" class="dark"><div class="wrap">
+<h2>Facilities</h2>
+<p class="sub">Everything for a comfortable stay.</p>
+<div class="fac">
+<div><b>Air-conditioned rooms</b><span>AC and non-AC options</span></div>
+<div><b>Free Wi-Fi</b><span>In every room</span></div>
+<div><b>Restaurant</b><span>Breakfast, lunch and dinner</span></div>
+<div><b>Room service</b><span>Meals brought to your door</span></div>
+<div><b>Parking</b><span>For cars and two-wheelers</span></div>
+<div><b>24-hour desk</b><span>Check in any time</span></div>
+</div></div></section>
+
+<section id="book"><div class="wrap">
+<h2>Request a booking</h2>
+<p class="sub">Send your dates and we will confirm by phone.</p>
+<form id="bf">
+<label>Your name<input name="n" required autocomplete="name"></label>
+<label>Phone number<input name="p" type="tel" required autocomplete="tel"></label>
+<label>Check-in<input name="ci" type="date" required></label>
+<label>Check-out<input name="co" type="date" required></label>
+<label>Room type<select name="r" id="rsel"></select></label>
+<label>Guests<select name="g"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
+<button class="btn" type="submit">Send request</button>
+</form>
+<div id="ok" hidden role="status"></div>
+</div></section>
+
+<footer>Paradise Elite Hotel, Chidambaram, Tamil Nadu</footer>
+
+<script>
+var ROOMS=[
+{n:"Standard Room",p:1200,f:["Non-AC","Double bed","Attached bathroom","Wi-Fi"]},
+{n:"Deluxe AC Room",p:1800,f:["Air-conditioned","Double bed","TV and hot water","Wi-Fi"]},
+{n:"Family Suite",p:2800,f:["Air-conditioned","Two beds","Sitting area","Wi-Fi"]}];
+var MENU=[
+["Idli (3)","Soft steamed rice cakes, sambar, chutney",40,"veg"],
+["Masala Dosa","Crisp dosa with potato masala",70,"veg"],
+["Parotta (2)","Layered flatbread with kurma",50,"veg"],
+["Veg Meals","Rice, sambar, rasam, poriyal, curd",110,"veg"],
+["Gobi Manchurian","Crisp cauliflower in spicy sauce",120,"veg"],
+["Egg Omelette","Two eggs, onion and chilli",45,"nv"],
+["Chicken 65","Spiced fried chicken starter",180,"nv"],
+["Chicken Biryani","Basmati rice, chicken, raita",210,"nv"],
+["Egg Biryani","Basmati rice, egg, raita",130,"nv"],
+["Chicken Kothu Parotta","Shredded parotta with chicken",170,"nv"],
+["Fish Fry","Fresh fish, house masala",200,"nv"],
+["Filter Coffee","Strong South Indian coffee",25,"veg"]];
+var rl=document.getElementById("roomList"),rs=document.getElementById("rsel");
+ROOMS.forEach(function(r){
+rl.insertAdjacentHTML("beforeend",'<div class="room"><div class="pic">'+r.n+'</div><div class="b"><ul>'+r.f.map(function(x){return"<li>"+x+"</li>"}).join("")+'</ul><span class="price">₹'+r.p+'</span> per night</div></div>');
+rs.insertAdjacentHTML("beforeend","<option>"+r.n+"</option>")});
+var ml=document.getElementById("menuList");
+function draw(f){ml.innerHTML=MENU.filter(function(m){return f==="all"||m[3]===f}).map(function(m){
+return'<div class="item"><div><span class="dot '+m[3]+'"></span><b>'+m[0]+'</b><small>'+m[1]+'</small></div><span class="amt">₹'+m[2]+'</span></div>'}).join("")}
+draw("all");
+document.querySelectorAll(".tabs button").forEach(function(b){b.addEventListener("click",function(){
+document.querySelectorAll(".tabs button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});draw(b.dataset.f)})});
+var d=new Date().toISOString().slice(0,10),f=document.getElementById("bf");
+f.ci.min=d;f.co.min=d;
+f.addEventListener("submit",function(e){e.preventDefault();
+if(f.co.value<=f.ci.value){var o=document.getElementById("ok");o.hidden=false;o.textContent="Check-out must be after check-in.";return}
+var o=document.getElementById("ok");o.hidden=false;
+o.textContent="Thank you, "+f.n.value+". We received your request for a "+f.r.value+" from "+f.ci.value+" to "+f.co.value+" for "+f.g.value+" guest(s). We will call "+f.p.value+" to confirm.";
+f.reset();f.ci.min=d;f.co.min=d})
+</script>
+</body>
+</html>
